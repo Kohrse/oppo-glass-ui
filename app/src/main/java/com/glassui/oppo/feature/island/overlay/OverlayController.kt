@@ -55,7 +55,7 @@ class OverlayController(
     /** Compose state: changing it recomposes the island. */
     private var expanded by mutableStateOf(false)
 
-    private val autoCollapse = Runnable { setExpanded(false) }
+    private val autoCollapse = Runnable { requestExpanded(false) }
     private val shrinkWindow = Runnable { resizeWindow(expandedSize = false) }
 
     fun show() {
@@ -94,7 +94,7 @@ class OverlayController(
                     nowPlaying = nowPlaying,
                     settings = settings,
                     expanded = expanded,
-                    onToggleExpanded = { setExpanded(!expanded) },
+                    onToggleExpanded = { requestExpanded(!expanded) },
                     onAction = { onAction(it) },
                 )
             }
@@ -188,7 +188,7 @@ class OverlayController(
 
     // ---- interaction ------------------------------------------------------------------
 
-    private fun setExpanded(value: Boolean) {
+    private fun requestExpanded(value: Boolean) {
         if (view == null) return
         handler.removeCallbacks(autoCollapse)
         handler.removeCallbacks(shrinkWindow)
