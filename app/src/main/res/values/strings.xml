@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">OPPO Glass UI</string>
+    <string name="channel_island_name">Glass Island status</string>
+    <string name="island_notification_title">Glass Island is running</string>
+    <string name="island_notification_text">Tap to open settings</string>
+    <string name="action_stop">Stop</string>
+</resources>

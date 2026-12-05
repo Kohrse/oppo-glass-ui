@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A glass pill inside the adaptive-icon safe zone. -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.92"
+        android:pathData="M36,44h36a10,10 0 0 1 0,20H36a10,10 0 0 1 0,-20z" />
+    <path
+        android:fillColor="#FF0C0C10"
+        android:pathData="M46,54m-4,0a4,4 0 1 1 8,0a4,4 0 1 1 -8,0" />
+</vector>
